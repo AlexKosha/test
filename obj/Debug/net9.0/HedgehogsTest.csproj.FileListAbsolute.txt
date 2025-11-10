@@ -1,0 +1,14 @@
+D:\HW\HedgehogsTest\bin\Debug\net9.0\HedgehogsTest.exe
+D:\HW\HedgehogsTest\bin\Debug\net9.0\HedgehogsTest.deps.json
+D:\HW\HedgehogsTest\bin\Debug\net9.0\HedgehogsTest.runtimeconfig.json
+D:\HW\HedgehogsTest\bin\Debug\net9.0\HedgehogsTest.dll
+D:\HW\HedgehogsTest\bin\Debug\net9.0\HedgehogsTest.pdb
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.AssemblyInfoInputs.cache
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.AssemblyInfo.cs
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.csproj.CoreCompileInputs.cache
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.dll
+D:\HW\HedgehogsTest\obj\Debug\net9.0\refint\HedgehogsTest.dll
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.pdb
+D:\HW\HedgehogsTest\obj\Debug\net9.0\HedgehogsTest.genruntimeconfig.cache
+D:\HW\HedgehogsTest\obj\Debug\net9.0\ref\HedgehogsTest.dll
